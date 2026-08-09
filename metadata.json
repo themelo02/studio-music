@@ -1,0 +1,6 @@
+{
+  "name": "Melo Music Record",
+  "description": "Plataforma oficial de música, gravadora e e-commerce de beats Som do Gueto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
